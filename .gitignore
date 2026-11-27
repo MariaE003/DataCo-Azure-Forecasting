@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets Azure
+.env
+.env.*
+*.key
+*.pem
+*credentials*.json
+
+# Données brutes
+data/
+*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+pipelines/
+*.zip
+scripts/
